@@ -69,7 +69,7 @@ I'm dedicated to crafting solutions that make a difference. Whether it's open-so
 I love collaborating on interesting projects and discussing tech! Feel free to reach out:
 
 - 📧 Email: [mwangijimmy35@gmail.com](mailto:mwangijimmy35@gmail.com)
-- 💼 LinkedIn: [Jimmy Mwangi](https://linkedin.com/in/jimmy-mwangi)
+- 💼 LinkedIn: [James Mwangi](https://linkedin.com/in/jimmy-mwangi)
 - 🐦 Twitter: [@techMJ_254](https://twitter.com/techMJ_254)
 - 🌐 Website: [yourwebsite.com](https://yourwebsite.com)
 
